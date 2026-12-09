@@ -32,4 +32,11 @@ pnpm --filter @mint/pascal-plugin test
 
 See the [changelog](./CHANGELOG.md) for each version's updates.
 
+## Mint 3D Generator Comparisons & Docs
+
+- [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
+- [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
+- [Measured 4-Generator ISS GLB Study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin)
+- [Mint MCP Setup Guides](https://docs.mint.gg/integrations/mcp) · [No-Subscription Credit Packs from $5](https://mint.gg/packs)
+
 MIT licensed.
