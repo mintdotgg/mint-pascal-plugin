@@ -32,6 +32,17 @@ pnpm --filter @mint/pascal-plugin test
 
 See the [changelog](./CHANGELOG.md) for each version's updates.
 
+## Search free CC0 3D models from Claude or Codex (no account)
+
+Need a ready-made CC0 GLB to drop into a scene without signing in or spending Credits? Connect Mint's no-account **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`, Streamable HTTP):
+
+```bash
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+Then ask your assistant: `"Use Mint's search_free_3d_models tool to find a free CC0 wooden dining chair and give me the GLB link and page URL."` See the [Free 3D Library MCP setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_pascal_mcp#free-library) for Cursor, VS Code, and Claude Desktop.
+
 ## Mint 3D Tools, CC0 Assets & Docs
 
 - [3D MCP server](https://mint.gg/3d-mcp-server) · [3D model API](https://mint.gg/3d-model-api) (AI generation via MCP or REST uses a Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5) · [Mint MCP Setup Guides](https://docs.mint.gg/integrations/mcp) · [Pascal Editor Plugin Docs](https://docs.mint.gg/integrations/pascal-editor)
