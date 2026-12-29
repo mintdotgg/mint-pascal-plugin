@@ -41,7 +41,7 @@ claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
 codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
 ```
 
-Then ask your assistant: `"Use Mint's search_free_3d_models tool to find a free CC0 wooden dining chair and give me the GLB link and page URL."` See the [Free 3D Library MCP setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_pascal_mcp#free-library) for Cursor, VS Code, and Claude Desktop.
+Then ask your assistant: `"Use Mint's search_free_3d_models tool to find a free CC0 wooden dining chair and give me the GLB link and page URL."` See the [Free 3D Library MCP setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_pascal_mcp#free-library) for Cursor, VS Code, and Claude Desktop. Or [add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no account); on `https://mcp.mint.gg/mcp`, `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (parametric GLB/STL parts) all cost 0 Credits.
 
 ## Mint 3D Tools, CC0 Assets & Docs
 
